@@ -16,11 +16,16 @@ GitHub Pages 镜像：
 https://gameboxtv.github.io/gamebox-feed/
 ```
 
-客户端会在该根路径下请求：
+客户端只需要 **`manifest.json.gz` 的地址**（上面两条里的任意一条 + `manifest.json.gz`）。
+清单里每个平台的分片写的都是绝对地址，所以客户端不做任何路径拼接：
 
-- `manifest.json.gz`
-- `feed/<PLATFORM>.games.json.gz`
-- `feed/<PLATFORM>.i18n.json.gz`
+```json
+"platforms": [
+  { "id": "FC", "count": 2544,
+    "games": "https://raw.githubusercontent.com/GameboxTV/gamebox-feed/main/feed/FC.games.json.gz",
+    "i18n":  "https://raw.githubusercontent.com/GameboxTV/gamebox-feed/main/feed/FC.i18n.json.gz" }
+]
+```
 
 目前包含 5 个平台（总计 14,911 条）：`FC` (2,544)、`SFC` (3,570)、`MD` (1,671)、`ARCADE` (2,107)、`FLASH` (5,019)。
 
