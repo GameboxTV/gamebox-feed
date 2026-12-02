@@ -27,7 +27,7 @@ https://gameboxtv.github.io/gamebox-feed/
 ]
 ```
 
-目前包含 5 个平台（总计 14,911 条）：`FC` (2,544)、`SFC` (3,570)、`MD` (1,671)、`ARCADE` (2,107)、`FLASH` (5,019)。
+目前包含 5 个平台（总计 13,600 条）：`FC` (2,544)、`SFC` (3,570)、`MD` (1,671)、`ARCADE` (2,107)、`FLASH` (3,708)。
 
 格式规范见主仓库 `GameboxTV/gamebox` 的 `docs/feed.md`。
 
